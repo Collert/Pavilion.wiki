@@ -2,6 +2,7 @@
    - Customers place orders at the POS terminal or the restaurant website.
    - The system assigns each order a unique ID and timestamps it.
    - Orders are broken down into individual items, each tagged with its respective **station** (e.g., Kitchen, Drinks Bar).
+   - If an order is placed through the **website** for either **pickup** or **delivery**, staff at the order marking stations must review and approve it before preparation begins.
 
 2. **Order Routing**
    - The system filters order items based on their assigned station.
