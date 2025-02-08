@@ -9,8 +9,8 @@
 ## Architecture & Components
 * [Overview of System Architecture](https://github.com/Collert/Pavilion/wiki/Overview-of-System-Architecture)
 * [Order Processing Workflow](https://github.com/Collert/Pavilion/wiki/Order-Processing-Workflow)
-* POS System Overview (includes Device Authorization)
-* Inventory Management System
+* [POS System Overview](https://github.com/Collert/Pavilion/wiki/POS-System-Overview)
+* [Inventory Management System](https://github.com/Collert/Pavilion/wiki/Inventory-Management-System)
 ## Contribution Guide
 How to Contribute
 * Code Standards & Best Practices
