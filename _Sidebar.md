@@ -4,13 +4,11 @@
 * Overview of Pavilion
 * Key Features & Goals
 ## Getting Started
-* Prerequisites & System Requirements
-* Installation & Setup Guide
-* Running the Project Locally
-User Login & Roles (merged from Authentication & Role Management)
+* [Prerequisites & System Requirements](https://github.com/Collert/Pavilion/wiki/Prerequisites-&-System-Requirements)
+* [Installation & Setup Guide](https://github.com/Collert/Pavilion/wiki/Installation-&-Setup-Guide)
 ## Architecture & Components
-* Overview of System Architecture
-* Order Processing Workflow
+* [Overview of System Architecture](https://github.com/Collert/Pavilion/wiki/Overview-of-System-Architecture)
+* [Order Processing Workflow](https://github.com/Collert/Pavilion/wiki/Order-Processing-Workflow)
 * POS System Overview (includes Device Authorization)
 * Inventory Management System
 ## Contribution Guide
