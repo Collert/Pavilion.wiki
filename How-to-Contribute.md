@@ -21,3 +21,6 @@ We welcome contributions from the community! Whether it's fixing bugs, adding ne
 
 ## Testing Your Changes
 - Ensure your changes do not introduce new errors or warnings.
+
+## Need Help?
+If you're unsure about anything, feel free to ask questions in GitHub Discussions or open an issue for clarification. We’re happy to help!
