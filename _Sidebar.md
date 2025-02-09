@@ -11,13 +11,11 @@
 * [Order Processing Workflow](https://github.com/Collert/Pavilion/wiki/Order-Processing-Workflow)
 * [POS System Overview](https://github.com/Collert/Pavilion/wiki/POS-System-Overview)
 * [Inventory Management System](https://github.com/Collert/Pavilion/wiki/Inventory-Management-System)
-## Contribution Guide
-How to Contribute
+## [Contribution Guide](https://github.com/Collert/Pavilion/wiki/How-to-Contribute)
 * Code Standards & Best Practices
 * Checking Issues & Picking Tasks
 * Submitting Issues & Pull Requests
-## Troubleshooting & FAQs
+## [Troubleshooting & FAQs](https://github.com/Collert/Pavilion/wiki/Troubleshooting-&-FAQs)
 * Common Issues & Fixes
 * Debugging Tips
 * Logs & Error Handling
-* Lovan Instance Running
